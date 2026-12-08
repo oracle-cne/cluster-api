@@ -17,9 +17,6 @@ mkdir charts
 ./bin/clusterctl generate provider --bootstrap kubeadm | helmify -crd-dir charts/bootstrap-capi
 ./bin/clusterctl generate provider --control-plane kubeadm | helmify -crd-dir charts/control-plane-capi
 ./bin/clusterctl generate provider --infrastructure oci | helmify -crd-dir charts/oci-capi
-rm ./bin/clusterctl
-
-find ./charts -type f
 
 echo "Customizing values for core-capi"
 yq -i '.controllerManager.manager.image.repository = "olcne/cluster-api-controller"' charts/core-capi/values.yaml
@@ -49,5 +46,3 @@ ociCapiVersion=$(yq '.controllerManager.manager.image.tag' charts/oci-capi/value
 yq -i ".appVersion = \"$ociCapiVersion\"" charts/oci-capi/Chart.yaml
 ociCapiSemVer=${ociCapiVersion:1}
 yq -i ".version = \"$ociCapiSemVer\"" charts/oci-capi/Chart.yaml
-
-find ./charts -type f
