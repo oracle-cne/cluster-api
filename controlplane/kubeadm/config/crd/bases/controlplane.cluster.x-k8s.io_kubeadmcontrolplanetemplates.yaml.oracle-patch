@@ -1,0 +1,34 @@
+diff --git a/controlplane/kubeadm/config/crd/bases/controlplane.cluster.x-k8s.io_kubeadmcontrolplanetemplates.yaml b/controlplane/kubeadm/config/crd/bases/controlplane.cluster.x-k8s.io_kubeadmcontrolplanetemplates.yaml
+index 279faf177e3aabb182e01d40a15367ccf3a371a7..0eb744c54146c5f71a763b758dd72a87567319fc 100644
+--- a/controlplane/kubeadm/config/crd/bases/controlplane.cluster.x-k8s.io_kubeadmcontrolplanetemplates.yaml
++++ b/controlplane/kubeadm/config/crd/bases/controlplane.cluster.x-k8s.io_kubeadmcontrolplanetemplates.yaml
+@@ -1447,6 +1447,14 @@ spec:
+                                       treated as errors.
+                                     type: boolean
+                                 type: object
++                              variant:
++                                description: variant selects the Operating System
++                                  variant to use for generated configuration.
++                                type: string
++                              version:
++                                description: version selects the Butane version to
++                                  use for generated configuration.
++                                type: string
+                             type: object
+                           initConfiguration:
+                             description: initConfiguration along with ClusterConfiguration
+@@ -4038,6 +4046,14 @@ spec:
+                                       treated as errors.
+                                     type: boolean
+                                 type: object
++                              variant:
++                                description: variant selects the Operating System
++                                  variant to use for generated configuration.
++                                type: string
++                              version:
++                                description: version selects the Butane version to
++                                  use for generated configuration.
++                                type: string
+                             type: object
+                           initConfiguration:
+                             description: initConfiguration along with ClusterConfiguration

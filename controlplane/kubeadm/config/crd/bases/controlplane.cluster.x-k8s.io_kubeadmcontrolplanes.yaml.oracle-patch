@@ -1,0 +1,34 @@
+diff --git a/controlplane/kubeadm/config/crd/bases/controlplane.cluster.x-k8s.io_kubeadmcontrolplanes.yaml b/controlplane/kubeadm/config/crd/bases/controlplane.cluster.x-k8s.io_kubeadmcontrolplanes.yaml
+index 1441421b45baee4895497c10cfa3e36a78d0974c..eb8365c642f2e3c9e14339f4e2ee19a67adf84e7 100644
+--- a/controlplane/kubeadm/config/crd/bases/controlplane.cluster.x-k8s.io_kubeadmcontrolplanes.yaml
++++ b/controlplane/kubeadm/config/crd/bases/controlplane.cluster.x-k8s.io_kubeadmcontrolplanes.yaml
+@@ -1421,6 +1421,14 @@ spec:
+                               be strictly parsed. If so, warnings are treated as errors.
+                             type: boolean
+                         type: object
++                      variant:
++                        description: variant selects the Operating System variant
++                          to use for generated configuration.
++                        type: string
++                      version:
++                        description: version selects the Butane version to use for
++                          generated configuration.
++                        type: string
+                     type: object
+                   initConfiguration:
+                     description: initConfiguration along with ClusterConfiguration
+@@ -4321,6 +4329,14 @@ spec:
+                               be strictly parsed. If so, warnings are treated as errors.
+                             type: boolean
+                         type: object
++                      variant:
++                        description: variant selects the Operating System variant
++                          to use for generated configuration.
++                        type: string
++                      version:
++                        description: version selects the Butane version to use for
++                          generated configuration.
++                        type: string
+                     type: object
+                   initConfiguration:
+                     description: initConfiguration along with ClusterConfiguration

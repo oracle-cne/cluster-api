@@ -1,0 +1,34 @@
+diff --git a/bootstrap/kubeadm/config/crd/bases/bootstrap.cluster.x-k8s.io_kubeadmconfigs.yaml b/bootstrap/kubeadm/config/crd/bases/bootstrap.cluster.x-k8s.io_kubeadmconfigs.yaml
+index 62ae44bc321d9528220734092dc2def0e6a4409a..c36f3b9103fb81763eec82cfae3b97226a642d0b 100644
+--- a/bootstrap/kubeadm/config/crd/bases/bootstrap.cluster.x-k8s.io_kubeadmconfigs.yaml
++++ b/bootstrap/kubeadm/config/crd/bases/bootstrap.cluster.x-k8s.io_kubeadmconfigs.yaml
+@@ -1363,6 +1363,14 @@ spec:
+                           strictly parsed. If so, warnings are treated as errors.
+                         type: boolean
+                     type: object
++                  variant:
++                    description: variant selects the Operating System variant to use
++                      for generated configuration.
++                    type: string
++                  version:
++                    description: version selects the Butane version to use for generated
++                      configuration.
++                    type: string
+                 type: object
+               initConfiguration:
+                 description: initConfiguration along with ClusterConfiguration are
+@@ -3758,6 +3766,14 @@ spec:
+                           strictly parsed. If so, warnings are treated as errors.
+                         type: boolean
+                     type: object
++                  variant:
++                    description: variant selects the Operating System variant to use
++                      for generated configuration.
++                    type: string
++                  version:
++                    description: version selects the Butane version to use for generated
++                      configuration.
++                    type: string
+                 type: object
+               initConfiguration:
+                 description: initConfiguration along with ClusterConfiguration are
