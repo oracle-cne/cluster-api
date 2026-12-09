@@ -85,5 +85,5 @@ docker save -o %{app_name_clusterctl}.tar %{docker_tag_clusterctl}
 /usr/local/share/olcne/%{app_name_clusterctl}.tar
 
 %changelog
-* Tue Dec 08 2026 Oracle Cloud Native Environment Authors <noreply@oracle.com> - 1.13.9-1
+* Wed Dec 09 2026 Oracle Cloud Native Environment Authors <noreply@oracle.com> - 1.13.9-1
 - Added Oracle specific build files for cluster-api.
